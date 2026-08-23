@@ -1,0 +1,404 @@
+/* ============================================================
+   DEVELOPER CARD
+   ============================================================ */
+
+.developer-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 360px;
+
+  padding: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 25px
+      rgba(15, 23, 42, 0.06);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* ============================================================
+   HOVER
+   ============================================================ */
+
+.developer-card:hover {
+  transform:
+    translateY(-5px);
+
+  border-color:
+    #c7d2fe;
+
+  box-shadow:
+    0 18px 40px
+      rgba(15, 23, 42, 0.11);
+}
+
+
+/* ============================================================
+   TOP
+   ============================================================ */
+
+.developer-card-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+
+/* ============================================================
+   AVATAR
+   ============================================================ */
+
+.developer-avatar {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 58px;
+  height: 58px;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #7c3aed
+    );
+
+  color: #ffffff;
+
+  font-size: 19px;
+  font-weight: 900;
+
+  letter-spacing: 0.03em;
+
+  box-shadow:
+    0 8px 18px
+      rgba(79, 70, 229, 0.22);
+}
+
+
+/* ============================================================
+   AVAILABILITY
+   ============================================================ */
+
+.developer-availability {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 6px 9px;
+
+  border: 1px solid #bbf7d0;
+
+  border-radius: 999px;
+
+  background: #f0fdf4;
+
+  color: #15803d;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+
+.availability-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+
+  box-shadow:
+    0 0 0 3px
+      rgba(34, 197, 94, 0.12);
+}
+
+
+/* ============================================================
+   INFORMATION
+   ============================================================ */
+
+.developer-card-info {
+  margin-bottom: 20px;
+}
+
+
+.developer-card-id {
+  display: inline-block;
+
+  margin-bottom: 5px;
+
+  color: #6366f1;
+
+  font-family:
+    "Courier New",
+    monospace;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+}
+
+
+.developer-card-name {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.02em;
+}
+
+
+.developer-card-location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  margin-top: 8px;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+.location-icon {
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   DETAILS
+   ============================================================ */
+
+.developer-card-details {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+
+.developer-detail {
+  display: flex;
+
+  align-items: center;
+
+  gap: 11px;
+
+  padding: 10px;
+
+  border: 1px solid #f1f5f9;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+}
+
+
+.detail-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  flex-shrink: 0;
+
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+.experience-icon {
+  background: #eef2ff;
+
+  color: #4f46e5;
+}
+
+
+.email-icon {
+  background: #ecfeff;
+
+  color: #0891b2;
+}
+
+
+.detail-content {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.detail-label {
+  margin-bottom: 2px;
+
+  color: #94a3b8;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.08em;
+}
+
+
+.detail-content strong {
+  color: #334155;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+.developer-email {
+  overflow: hidden;
+
+  max-width: 220px;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* ============================================================
+   PROFILE BUTTON
+   ============================================================ */
+
+.developer-profile-button {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin-top: auto;
+
+  padding: 12px 14px;
+
+  border: 1px solid #e0e7ff;
+
+  border-radius: 11px;
+
+  background: #eef2ff;
+
+  color: #4338ca;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+
+.developer-profile-button:hover {
+  border-color: #6366f1;
+
+  background: #6366f1;
+
+  color: #ffffff;
+
+  transform:
+    translateY(-1px);
+}
+
+
+.profile-arrow {
+  font-size: 17px;
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.developer-profile-button:hover
+.profile-arrow {
+  transform:
+    translateX(4px);
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+  .developer-card {
+    min-height: 340px;
+
+    padding: 20px;
+
+    border-radius: 17px;
+  }
+
+
+  .developer-avatar {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 14px;
+
+    font-size: 17px;
+  }
+
+
+  .developer-card-name {
+    font-size: 19px;
+  }
+
+
+  .developer-email {
+    max-width: 180px;
+  }
+
+}
