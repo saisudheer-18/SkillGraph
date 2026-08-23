@@ -1218,47 +1218,35 @@ Recommended screenshots include:
 
 ### Dashboard
 
-![Dashboard](screenshots/01-dashboard.png)
+![Dashboard](screenshots/01-dashboard-1.png)
+
+![Dashboard](screenshots/01-dashboard-2.png)
+
+![Dashboard](screenshots/01-dashboard-3.png)
 
 ### Developer Details
 
 ![Developer Details](screenshots/02-developer-details.png)
 
+![Developer Details](screenshots/02-developer-details-2.png)
+
+![Developer Details](screenshots/02-developer-details-3.png)
+
 ### Knowledge Graph
 
 ![Knowledge Graph](screenshots/03-knowledge-graph.png)
 
+![Knowledge Graph](screenshots/03-knowledge-graph-1.png)
+
+![Knowledge Graph](screenshots/03-knowledge-graph-2.png)
 ### Recommended Jobs
 
-![Recommended Jobs](screenshots/04-job-recommendations.png)
+![Recommended Jobs](screenshots/04-job-recommendations-0.png)
 
-### Graph Matching
+![Recommended Jobs](screenshots/04-job-recommendations-1.png)
 
-![Graph Matching](screenshots/05-multi-hop-match.png)
+![Recommended Jobs](screenshots/04-job-recommendations-2.png)
 
-### Developer Profile
-
-![Developer Profile](screenshots/06-developer-profile.png)
-
-> Update the filenames above if the actual screenshot filenames in the repository are different.
-
----
-
-# 🌐 Hosted Demo
-
-**Live Application:**
-
-> ADD_LIVE_DEMO_URL
-
-The hosted application demonstrates the complete flow:
-
-```text
-Dashboard
-→ Developer
-→ SkillGraph
-→ Job Matching
-→ Job Details
-```
 
 ---
 
@@ -1266,7 +1254,7 @@ Dashboard
 
 **Demo Video:**
 
-> [ADD_SCREEN_RECORDING_URL](https://drive.google.com/file/d/1HY25Msl_ovwLXEmkrBT9BnuXVGyzBFcv/view?usp=sharing)
+> [SCREEN_RECORDING_URL](https://drive.google.com/file/d/1HY25Msl_ovwLXEmkrBT9BnuXVGyzBFcv/view?usp=sharing)
 
 The recording demonstrates:
 
